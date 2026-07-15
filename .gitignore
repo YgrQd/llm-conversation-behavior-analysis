@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.venv/
+venv/
+env/
+.env
+cache/
+huggingface_cache/
+models/
+checkpoints/
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.log
+
+# Large raw datasets: keep documentation only.
+data/raw/*
+!data/raw/README.md
+
+# Full processed datasets remain local; publish only small portfolio samples.
+data/processed/*
+!data/processed/README.md
+!data/processed/portfolio_samples/
+!data/processed/portfolio_samples/**
+
+# Local historical artifacts may contain large experiment outputs.
+archive/experiments/data/
+archive/experiments/cache/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,21 @@
+﻿diagnostic,value,status
+first_prompt_length_transform,log1p,pass
+reference_category,Knowledge_Explanation,pass
+original_covariance,nonrobust,retained_for_comparison
+additional_covariance,HC3,pass
+converged,True,pass
+separation_warning,False,no_warning
+maximum_absolute_coefficient,1.7405472082861901,no_large_coefficient_signal
+maximum_vif,3.4913306596197593,pass
+maximum_vif_term,"C(predicted_category, Treatment(reference='Knowledge_Explanation'))[T.Advice_Planning]",information
+sample_count,8691,information
+aic,10139.182403605504,information
+mcfadden_pseudo_r_squared,0.011605062081505246,information
+minimum_predicted_probability,0.22394914020202844,pass
+maximum_predicted_probability,0.8274446772255043,pass
+warning_count,0,none
+full_sample_count,8691,information
+deduplicated_sample_count,6949,information
+removed_duplicate_rows,1742,information
+multi_turn_rate_spearman_full_vs_deduplicated,0.9878787878787878,information
+median_rounds_spearman_full_vs_deduplicated,0.40824829046386296,information
